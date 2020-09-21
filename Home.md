@@ -1,1 +1,1 @@
-大家好，这是我们FlowGame的项目所在地，FlowGame是一个会自动持续迭代的个性化游戏
+大家好，这是我们FlowGame项目的wiki所在地，FlowGame是一个会自动持续迭代的个性化游戏
